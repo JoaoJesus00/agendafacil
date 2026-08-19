@@ -1,7 +1,7 @@
 from pydantic import BaseModel
 from datetime import time, date
 from decimal import Decimal
-from backend.models import DiaDaSemana, StatusAgendamento
+from models import DiaDaSemana, StatusAgendamento
 
 class EmpresasSchema(BaseModel):
     nome: str

@@ -1,11 +1,11 @@
 from fastapi import APIRouter, Depends
-from backend.database import get_db
+from database import get_db
 from sqlalchemy.orm import Session
-from backend.schemas import EmpresasSchema, EmpresaPublica, EmpresaPrivada
-from backend.models import Empresas as EmpresaModel
-from backend.models import Servicos as ServicosModel
-from backend.models import HorarioFuncionamento as HorariosModel
-from backend.models import Agendamentos as AgendamentosModel
+from schemas import EmpresasSchema, EmpresaPublica, EmpresaPrivada
+from models import Empresas as EmpresaModel
+from models import Servicos as ServicosModel
+from models import HorarioFuncionamento as HorariosModel
+from models import Agendamentos as AgendamentosModel
 from unidecode import unidecode
 
 router = APIRouter()

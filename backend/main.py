@@ -1,10 +1,11 @@
 from fastapi import FastAPI
-from backend.database import engine, Base
-from backend.models import Empresas, Servicos, HorarioFuncionamento, Agendamentos
-from routers import empresas
+from database import engine, Base
+from routers import empresas, servicos, horarios
 
 app = FastAPI()
 
 Base.metadata.create_all(bind=engine)
 
 app.include_router(empresas.router)
+app.include_router(servicos.router)
+app.include_router(horarios.py)

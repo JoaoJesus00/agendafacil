@@ -1,6 +1,6 @@
 import enum
 from sqlalchemy import Column, Integer, String, ForeignKey, Numeric, Enum, Time, Date
-from backend.database import Base
+from database import Base
 
 class DiaDaSemana(enum.Enum):
     SEGUNDA = 'Segunda-feira'
